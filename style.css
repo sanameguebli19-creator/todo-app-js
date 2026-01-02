@@ -29,3 +29,33 @@ footer {
   padding: 1rem;
   background-color: #f1f1f1;
 }
+.hero {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn {
+  text-decoration: none;
+  background-color: #4CAF50;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #43a047;
+}
+@media (max-width: 768px) {
+  header {
+    padding: 1.5rem;
+  }
+
+  main {
+    padding: 1rem;
+  }
+}
